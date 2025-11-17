@@ -1,1 +1,2 @@
-This is new file in repo
+This is the new file in repo
+Now file is updat
